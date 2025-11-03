@@ -1,0 +1,1008 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Typography Scale - Design System */
+:root {
+  --font-size-small: 0.9rem;
+  --font-size-base: 1.2rem;
+  --font-size-medium: 1.5rem;
+  --font-size-large: 2rem;
+  --font-size-xl: 2.5rem;
+  --font-size-xxl: 3rem;
+  --font-size-xxxl: 4rem;
+}
+
+/* Inline formatting styles */
+strong {
+  font-weight: bold !important;
+}
+
+em {
+  font-style: italic !important;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Header context display */
+.header-context {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-size: var(--font-size-small);
+  color: #666666;
+  font-weight: normal;
+  z-index: 10;
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+/* Base component styles */
+.slide-component-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 100%; /* Strict width constraint */
+  max-height: 100%; /* Strict height constraint */
+  overflow: hidden; /* Hide any overflow */
+  flex-shrink: 0; /* Don't allow container to shrink */
+  flex-grow: 0; /* Don't allow container to grow */
+}
+
+.slide-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  width: 100%; /* Fixed width */
+  max-width: 100%; /* Strict width constraint */
+  overflow: hidden; /* Hide any overflow */
+  min-width: 0; /* Allow content to shrink */
+  min-height: 0; /* Allow content to shrink */
+}
+
+/* Override centering for text-image layout specifically */
+.layout-text-image .slide-content {
+  justify-content: flex-start !important; /* Override center alignment for text-image layout */
+  align-items: flex-start !important; /* Align to top-left */
+}
+
+.layout-text-image .slide-body {
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+}
+
+.slide-component {
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 0;
+  max-width: calc(75% - 2rem); /* Reduced to 75% */
+  max-height: calc(75vh - 4rem); /* Reduced to 75vh */
+  width: 75%; /* Reduced to 75% */
+  aspect-ratio: 16 / 9; /* Maintain 16:9 aspect ratio */
+  display: flex;
+  flex-direction: column;
+  color: #333333;
+  box-sizing: border-box;
+  overflow: hidden; /* Prevent any expansion */
+  contain: layout style size; /* Prevent child elements from affecting slide layout */
+}
+
+/* Ensure all layout types fill the available space */
+.layout-basic,
+.layout-title,
+.layout-header,
+.layout-two-column,
+.layout-grid,
+.layout-text-image,
+.layout-image,
+.layout-table {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Enforce width */
+  max-width: 100%; /* Prevent expansion */
+  min-width: 0; /* Allow shrinking */
+  overflow: hidden; /* Hide any overflow */
+}
+
+/* Ensure slide body takes up remaining space */
+.slide-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%; /* Enforce width */
+  max-width: 100%; /* Prevent expansion */
+  min-width: 0; /* Allow shrinking */
+}
+
+/* For grid layouts, ensure grid container fills space */
+.layout-grid .grid-container,
+.layout-two-column .two-column-container,
+.layout-text-image .text-image-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Ensure content scales to fit */
+.content-line {
+  font-size: var(--font-size-base);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+  color: #333333;
+}
+
+.slide-title {
+  font-size: var(--font-size-large);
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 1rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.slide-title-large {
+  font-size: var(--font-size-xxxl);
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 1rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.slide-title-header {
+  font-size: var(--font-size-xxl);
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 1rem;
+  text-align: center;
+  border-bottom: none;
+  padding-bottom: 0.5rem;
+  flex-shrink: 0;
+}
+
+
+.slide-author {
+  font-size: var(--font-size-base);
+  color: #666666;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.content-line {
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #333333;
+}
+
+.lesson-length {
+  font-size: var(--font-size-small);
+  color: #666666;
+  text-align: center;
+}
+
+/* Layout-specific styles */
+.layout-basic {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.layout-basic .slide-body {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.layout-basic .content-body {
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+}
+
+/* Text wrapping and list styling for basic layout */
+.layout-basic .content-body .content-line {
+  margin-bottom: 0.05rem;
+  line-height: inherit;
+  font-size: inherit;
+  flex-shrink: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  min-width: 0;
+  overflow: hidden;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+}
+
+.layout-basic .content-body ul {
+  margin: 0.1rem 0;
+  padding-left: 1rem;
+  list-style-type: disc;
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+}
+
+.layout-basic .content-body li {
+  margin-bottom: 0.05rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  text-indent: 0;
+  padding-left: 0;
+}
+
+.layout-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+.layout-title .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 2rem;
+}
+
+.layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.layout-title .slide-author {
+  font-size: var(--font-size-base);
+  margin-top: 1rem;
+}
+
+.layout-title .slide-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+  line-height: 1.6;
+  color: #555555;
+}
+
+.layout-title .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 2rem;
+}
+
+.layout-header {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 2rem;
+}
+
+.layout-header .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 2rem;
+}
+
+.layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.layout-header .slide-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+  line-height: 1.6;
+  text-align: center;
+  color: #555555;
+}
+
+.layout-header .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 2rem;
+}
+
+.layout-two-column .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 2rem;
+}
+
+.layout-two-column .two-column-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  height: 100%;
+  flex: 1;
+  overflow: hidden;
+}
+
+.layout-two-column .column {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start; /* Align content to the left */
+  text-align: left; /* Left-align text like grid layout */
+  padding: 0.5rem; /* Add padding like grid items */
+  width: calc(100% - 0.5rem); /* Reduce width slightly to prevent cutoff */
+  max-width: calc(100% - 0.5rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.layout-two-column .column.left-column {
+  border-right: none;
+}
+
+.layout-two-column .column-title {
+  text-align: left; /* Align headers to the left to match content */
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.layout-two-column .column-content {
+  overflow: hidden; /* No scrolling - content dynamically sized to fit */
+  flex: 1;
+  width: calc(100% - 0.25rem); /* Reduce content width slightly to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.layout-two-column .column-content .content-line {
+  margin-bottom: 0.05rem;
+  line-height: inherit;
+  font-size: inherit;
+  flex-shrink: 0;
+  word-wrap: break-word; /* Break only at word boundaries */
+  overflow-wrap: break-word; /* Break long words only when necessary */
+  word-break: normal; /* Don't break words aggressively - keep whole words together */
+  hyphens: none; /* No hyphens - keep words intact */
+  width: calc(100% - 0.25rem); /* Slightly reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  min-width: 0;
+  overflow: hidden;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+}
+
+/* List styling for two-column layout */
+.layout-two-column .column-content ul {
+  margin: 0.1rem 0;
+  padding-left: 1rem;
+  list-style-type: disc;
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+}
+
+.layout-two-column .column-content li {
+  margin-bottom: 0.05rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  text-indent: 0;
+  padding-left: 0;
+}
+
+.layout-two-column .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 2rem;
+}
+
+.layout-grid .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 1rem;
+}
+
+.layout-grid .grid-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); /* Force columns to never expand beyond available space */
+  grid-template-rows: 1fr 1fr;
+  gap: 0;
+  height: 100%;
+  flex: 1;
+  overflow: hidden;
+  width: 100%; /* Enforce container width */
+  max-width: 100%; /* Prevent expansion */
+  max-height: 100%; /* Prevent vertical expansion */
+  min-width: 0; /* Allow shrinking */
+  contain: layout style size; /* Prevent child elements from affecting parent layout */
+}
+
+.layout-grid .grid-item {
+  padding: 0.5rem; /* Equal padding on all sides for symmetric text positioning */
+  border: 1px solid transparent !important; /* Keep border structure but make it invisible */
+  border-radius: 4px;
+  background-color: transparent !important; /* Make background invisible too - override theme styles */
+  background: none !important; /* Ensure no background from themes */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start; /* Align items to the left instead of center */
+  text-align: left; /* Align text to the left instead of center */
+  overflow: hidden; /* No scrolling - content should fit */
+  min-height: 0; /* Prevent flexbox issues */
+  height: 100%; /* Ensure consistent height */
+  min-width: 0; /* Prevent horizontal expansion */
+  width: 90%; /* Reduce width to 90% to give less horizontal space for text */
+  max-width: 90%; /* Constrain to 90% of grid cell width */
+  max-height: 100%; /* Constrain to grid cell height */
+  contain: layout style size; /* Prevent child elements from affecting parent layout */
+}
+
+.layout-grid .grid-item-title {
+  font-size: var(--font-size-base);
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+  flex-shrink: 0;
+  text-align: left; /* Align header to the left to match content */
+  width: 100%;
+}
+
+.layout-grid .grid-item-content {
+  font-size: var(--font-size-small);
+  overflow: hidden; /* No scrolling - content dynamically sized to fit */
+  flex: 1;
+  width: calc(100% - 0.5rem); /* Reduce content width slightly to prevent cutoff */
+  max-width: calc(100% - 0.5rem); /* Ensure content doesn't exceed container */
+  text-align: left; /* Better for list items */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0; /* Prevent horizontal expansion */
+  box-sizing: border-box; /* Include padding in width calculations */
+}
+
+.layout-grid .grid-item-content .content-line {
+  margin-bottom: 0.05rem;
+  line-height: inherit;
+  font-size: inherit;
+  flex-shrink: 0;
+  word-wrap: break-word; /* Break only at word boundaries */
+  overflow-wrap: break-word; /* Break long words only when necessary */
+  word-break: normal; /* Don't break words aggressively - keep whole words together */
+  hyphens: none; /* No hyphens - keep words intact */
+  width: calc(100% - 0.25rem); /* Slightly reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem); /* Strict width constraint with buffer */
+  min-width: 0; /* Allow text to shrink */
+  overflow: hidden; /* Hide any overflow */
+  white-space: pre-wrap; /* Preserve spacing but allow wrapping */
+  box-sizing: border-box; /* Include any padding in width calculations */
+}
+
+/* List styling for grid items */
+.layout-grid .grid-item-content ul {
+  margin: 0.1rem 0;
+  padding-left: 1rem;
+  list-style-type: disc;
+  width: calc(100% - 0.25rem); /* Reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+}
+
+.layout-grid .grid-item-content li {
+  margin-bottom: 0.05rem;
+  word-wrap: break-word; /* Break only at word boundaries */
+  overflow-wrap: break-word; /* Break long words only when necessary */
+  word-break: normal; /* Don't break words aggressively - keep whole words together */
+  hyphens: none; /* No hyphens - keep words intact */
+  text-indent: 0; /* Ensure proper alignment */
+  padding-left: 0;
+}
+
+.layout-grid .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 2rem;
+}
+
+.layout-text-image .text-image-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  height: 100%;
+  overflow: hidden;
+}
+
+.layout-text-image .text-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Changed from center to flex-start */
+  align-items: flex-start; /* Align content to the left */
+  text-align: left; /* Left-align text like grid layout */
+  padding: 0.5rem; /* Add padding like other layouts */
+  width: calc(100% - 0.25rem); /* Reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.layout-text-image .image-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Changed from center to flex-start */
+  align-items: center; /* Keep images centered horizontally */
+  padding: 0rem 0.5rem 0rem 0.5rem; /* Remove top/bottom padding to give more space */
+  width: calc(100% - 0.25rem); /* Reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+  overflow: visible; /* Allow slight overflow to show full image */
+  min-width: 0;
+  margin-top: -2.2rem; /* Move the entire image section higher */
+}
+
+.layout-text-image .image-content {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+/* Text wrapping and list styling for text-image layout */
+.layout-text-image .text-section .content-line {
+  margin-bottom: 0.05rem;
+  line-height: inherit;
+  font-size: inherit;
+  flex-shrink: 0;
+  word-wrap: break-word; /* Break only at word boundaries */
+  overflow-wrap: break-word; /* Break long words only when necessary */
+  word-break: normal; /* Don't break words aggressively - keep whole words together */
+  hyphens: none; /* No hyphens - keep words intact */
+  width: calc(100% - 0.25rem); /* Slightly reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  min-width: 0;
+  overflow: hidden;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+}
+
+.layout-text-image .text-section ul {
+  margin: 0.1rem 0;
+  padding-left: 1rem;
+  list-style-type: disc;
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+}
+
+.layout-text-image .text-section li {
+  margin-bottom: 0.05rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  text-indent: 0;
+  padding-left: 0;
+}
+
+.content-body-minimal {
+  text-align: center;
+  font-size: var(--font-size-base);
+  color: #666666;
+}
+
+.content-body-header {
+  font-size: var(--font-size-base);
+  line-height: 1.8;
+  color: #333333;
+}
+
+/* Navigation styles */
+.slide-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.nav-button {
+  padding: 0.5rem 1rem;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: var(--font-size-base);
+}
+
+.nav-button:disabled {
+  background-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+.slide-indicators {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.indicator {
+  padding: 0.25rem 0.5rem;
+  background-color: #e0e0e0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: var(--font-size-small);
+}
+
+.indicator.active {
+  background-color: #007acc;
+  color: white;
+}
+
+.slide-counter {
+  font-size: var(--font-size-small);
+  color: #666666;
+}
+
+.error-message,
+.loading-message,
+.empty-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+.error-message h3 {
+  color: #dc2626;
+  margin-bottom: 1rem;
+}
+
+.loading-message p,
+.empty-message p {
+  color: #6b7280;
+  font-size: var(--font-size-base);
+}
+
+/* Image layout styles */
+.layout-image {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.layout-image .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 2rem;
+}
+
+.layout-image .slide-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.layout-image .image-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 1rem;
+}
+
+.layout-image .image-container img {
+  max-width: 98%;
+  max-height: 95%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.layout-image .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 2rem;
+}
+
+/* Present mode styles */
+.present-mode-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Font sizes will be scaled by zoom property, no additional scaling needed */
+
+/* Allow normal text wrapping in present mode for proper scaling */
+.present-mode-overlay .slide-component .content-line,
+.present-mode-overlay .slide-component .slide-title,
+.present-mode-overlay .slide-component .slide-title-large,
+.present-mode-overlay .slide-component .slide-title-header,
+.present-mode-overlay .slide-component .content-body-minimal,
+.present-mode-overlay .slide-component .content-body-header,
+.present-mode-overlay .slide-component .slide-author,
+.present-mode-overlay .slide-component .grid-item-content,
+.present-mode-overlay .slide-component .column-content,
+.present-mode-overlay .slide-component .text-section,
+.present-mode-overlay .slide-component .grid-item-title,
+.present-mode-overlay .slide-component .column-title,
+.present-mode-overlay .slide-component .lesson-length,
+.present-mode-overlay .slide-component ul,
+.present-mode-overlay .slide-component li,
+.present-mode-overlay .slide-component .content-body,
+.present-mode-overlay .slide-component .slide-intro {
+  white-space: normal;
+}
+
+/* Spacing will be scaled by zoom property, no additional scaling needed */
+
+.present-mode-overlay .slide-navigation {
+  display: none;
+}
+
+.present-button {
+  padding: 0.5rem 1rem;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  margin-left: 1rem;
+}
+
+/* Table layout styles */
+.layout-table {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.layout-table .slide-header {
+  flex: 0 0 auto;
+  margin-bottom: 1rem;
+}
+
+.layout-table .slide-body {
+  flex: 1;
+  overflow: hidden;
+  padding: 0.5rem;
+}
+
+.layout-table .table-container {
+  width: 100%;
+  height: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.layout-table .table-cell {
+  padding: 0.5rem;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: inherit;
+  line-height: inherit;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.layout-table .table-header-cell {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.layout-table .table-data-cell {
+  background-color: #ffffff;
+}
+
+.layout-table .table-corner-cell {
+  background-color: #e8e8e8;
+}
+
+.layout-table .slide-footer {
+  flex: 0 0 auto;
+  margin-top: 1rem;
+}
+
+/* Text-Video Layout CSS - Match text-image layout exactly */
+.layout-text-video {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Enforce width */
+  max-width: 100%; /* Prevent expansion */
+  min-width: 0; /* Allow shrinking */
+  overflow: hidden; /* Hide any overflow */
+}
+
+/* Remove glow/shadow from text-video layout to match text-image */
+.slide-component .layout-text-video {
+  box-shadow: none !important;
+}
+
+.layout-text-video .slide-component {
+  box-shadow: none !important;
+}
+
+/* Override all theme-specific shadows for text-video layout */
+.slide-component-theme-default .layout-text-video,
+.slide-component-theme-cyber .layout-text-video,
+.slide-component-theme-caution-tape .layout-text-video,
+.slide-component-theme-caution-tape-robotics .layout-text-video,
+.slide-component-theme-kids-stem .layout-text-video,
+.slide-component-theme-ocean .layout-text-video {
+  box-shadow: none !important;
+}
+
+/* Also override for the slide component with text-video inside */
+.slide-component.slide-component-theme-default .layout-text-video,
+.slide-component.slide-component-theme-cyber .layout-text-video,  
+.slide-component.slide-component-theme-caution-tape .layout-text-video,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video,
+.slide-component.slide-component-theme-kids-stem .layout-text-video,
+.slide-component.slide-component-theme-ocean .layout-text-video {
+  box-shadow: none !important;
+}
+
+.layout-text-video .slide-content {
+  justify-content: flex-start !important; /* Override center alignment for text-video layout */
+  align-items: flex-start !important; /* Align to top-left */
+}
+
+.layout-text-video .slide-body {
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+}
+
+.layout-text-video .text-video-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  height: 100%;
+  overflow: hidden;
+  flex: 1;
+}
+
+.layout-text-video .text-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Changed from center to flex-start */
+  align-items: flex-start; /* Align content to the left */
+  text-align: left; /* Left-align text like grid layout */
+  padding: 0.5rem; /* Add padding like other layouts */
+  width: calc(100% - 0.25rem); /* Reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 0;
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.layout-text-video .video-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Changed from center to flex-start */
+  align-items: center; /* Keep videos centered horizontally */
+  padding: 0.5rem; /* Add padding like other layouts */
+  width: calc(100% - 0.25rem); /* Reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 0;
+}
+
+/* Text content styling - match text-image layout */
+.layout-text-video .text-section .content-line {
+  margin-bottom: 0.05rem;
+  line-height: inherit;
+  font-size: inherit;
+  flex-shrink: 0;
+  word-wrap: break-word; /* Break only at word boundaries */
+  overflow-wrap: break-word; /* Break long words only when necessary */
+  word-break: normal; /* Don't break words aggressively - keep whole words together */
+  hyphens: none; /* No hyphens - keep words intact */
+  width: calc(100% - 0.25rem); /* Slightly reduce width to prevent cutoff */
+  max-width: calc(100% - 0.25rem);
+  min-width: 0;
+  overflow: hidden;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* List styling - match text-image layout */
+.layout-text-video .text-section ul {
+  margin: 0.1rem 0;
+  padding-left: 1rem;
+  list-style-type: disc;
+  width: calc(100% - 0.25rem);
+  max-width: calc(100% - 0.25rem);
+  box-sizing: border-box;
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.layout-text-video .text-section li {
+  margin-bottom: 0.05rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  text-indent: 0;
+  padding-left: 0;
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Video Layout CSS - Add Aptos font support */
+.layout-video {
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.layout-video .slide-title,
+.layout-video .slide-author,
+.layout-video .lesson-length {
+  font-family: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Activity Type Label - Base Styling */
+.activity-type-label {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 10;
+  color: #333;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}

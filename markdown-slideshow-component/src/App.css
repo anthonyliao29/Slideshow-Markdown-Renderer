@@ -1,0 +1,399 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Mode buttons styling */
+.mode-button {
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-left: 1rem;
+  transition: all 0.2s ease;
+}
+
+.mode-button:hover {
+  background-color: #f5f5f5;
+  border-color: #d0d0d0;
+}
+
+.mode-button.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.mode-button.active:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* Edit mode layout styles */
+.edit-mode-container {
+  display: flex;
+  height: calc(100vh - 120px); /* Account for header height */
+  gap: 1rem;
+  padding: 0;
+  max-width: none;
+  margin: 0;
+}
+
+.editor-panel,
+.viewer-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Prevent flex overflow */
+  height: 100%;
+}
+
+/* Markdown editor styles */
+.markdown-editor-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.markdown-editor-header {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+  border-radius: 8px 8px 0 0;
+}
+
+.markdown-editor-header h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333333;
+}
+
+.editor-hint {
+  font-size: 0.9rem;
+  color: #666666;
+}
+
+.markdown-editor {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #333333;
+  tab-size: 2;
+}
+
+.markdown-editor::placeholder {
+  color: #999999;
+  font-style: italic;
+}
+
+.markdown-editor-footer {
+  padding: 0.5rem 1rem;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #666666;
+  border-radius: 0 0 8px 8px;
+}
+
+.character-count {
+  font-weight: 500;
+}
+
+.slide-hint {
+  font-style: italic;
+}
+
+/* Viewer panel styles */
+.viewer-header {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px 8px 0 0;
+}
+
+.viewer-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333333;
+}
+
+.slide-indicator {
+  font-size: 0.9rem;
+  color: #666666;
+  font-weight: 500;
+}
+
+.viewer-content {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+/* Layout Guide Styles */
+.layout-guide-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.layout-guide-container {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 80vh;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-guide-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+}
+
+.layout-guide-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.layout-guide-close {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.layout-guide-close:hover {
+  background-color: #0056b3;
+}
+
+.layout-guide-search {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.layout-guide-search-input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.layout-guide-search-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.layout-guide-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 2rem;
+}
+
+.layout-guide-card {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.layout-guide-card:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.layout-guide-card-header {
+  padding: 1rem;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.layout-guide-card-header:hover {
+  background: #f8f9fa;
+}
+
+.layout-guide-card-header.expanded {
+  background: #007bff;
+  color: white;
+}
+
+.layout-guide-expand-icon {
+  transition: transform 0.3s;
+  color: #666;
+}
+
+.layout-guide-card-header.expanded .layout-guide-expand-icon {
+  transform: rotate(180deg);
+  color: white;
+}
+
+.layout-guide-card-content {
+  padding: 1.5rem;
+  background: #fafafa;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.layout-guide-rule {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.layout-guide-example-header,
+.layout-guide-preview-header {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.layout-guide-code {
+  background: #2d3748;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.layout-guide-preview {
+  margin-top: 1rem;
+}
+
+.layout-guide-preview-content {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Responsive design for edit mode */
+@media (max-width: 768px) {
+  .edit-mode-container {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .editor-panel,
+  .viewer-panel {
+    height: 50vh;
+  }
+  
+  .mode-button {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .layout-guide-container {
+    width: 95%;
+    max-height: 90vh;
+  }
+
+  .layout-guide-header,
+  .layout-guide-search,
+  .layout-guide-content {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,631 @@
+/* Caution Tape Robotics Theme */
+.slide-component.slide-component-theme-caution-tape-robotics {
+  font-family: 'Montserrat', 'Aptos', sans-serif;
+  color: #FFFFFF;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+
+/* Title layout background with vertical centering override */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title {
+  background-image: url('/images/caution-tape-title-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+}
+
+/* Title header positioning - slightly lower and more to the right */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-header {
+  position: absolute !important;
+  top: 43% !important;
+  left: 3rem !important;
+  transform: translateY(-50%) !important;
+  width: 100% !important;
+  text-align: left !important;
+  padding-left: 2rem !important;
+}
+
+/* Body content positioning - slightly higher and more to the right */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-body {
+  position: absolute !important;
+  top: 55% !important;
+  left: 3rem !important;
+  transform: translateY(-50%) !important;
+  width: 80% !important;
+  text-align: left !important;
+  padding-left: 2rem !important;
+  padding-right: 2rem !important;
+}
+
+/* Force body content elements to be left-aligned */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-body .content-body-minimal {
+  text-align: left !important;
+}
+
+/* Additional left alignment for title layout body content */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-body {
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .content-body-minimal {
+  text-align: left !important;
+  width: 100% !important;
+}
+
+/* Footer positioning - at bottom */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-footer {
+  position: absolute !important;
+  top: 65% !important;
+  left: 0 !important;
+  transform: translateY(-50%) !important;
+  width: 100% !important;
+  text-align: left !important;
+  padding-left: 2rem !important;
+}
+
+/* Title layout positioning adjustments - Left aligned */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-header {
+  text-align: left !important;
+  margin-bottom: 1rem;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-body {
+  text-align: left !important;
+  margin-bottom: 1rem;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-footer {
+  text-align: left !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-title-large,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .lesson-length {
+  text-align: left !important;
+}
+
+/* Title layout - make title text smaller, white, and unbolded */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-title-large {
+  font-weight: 300 !important;
+  color: white !important;
+  font-size: 3rem !important;
+}
+
+/* Title layout - make body text white and bolded with Montserrat font */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .content-body-minimal {
+  color: white !important;
+  font-weight: bold !important;
+  font-family: 'Montserrat', 'Aptos', sans-serif !important;
+}
+
+/* Header layout background with relative positioning */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header {
+  background-image: url('/images/caution-tape-header-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+}
+
+/* Header layout title - make numbers bigger, vertically stretched, dark grey, no shadow, left aligned */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .slide-title-header {
+  font-size: 12rem !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  position: absolute !important;
+  top: 20% !important;
+  left: 25% !important;
+  transform: translate(-50%, -50%) scaleY(1.2) !important;
+  text-align: left !important;
+  z-index: 10 !important;
+  color: #444444 !important;
+  text-shadow: none !important;
+}
+
+/* Header layout body content styling - left aligned container */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .slide-body {
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+/* Header layout content styling - independent positioning */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .content-header {
+  color: #444444 !important;
+  text-shadow: none !important;
+  font-size: 2.2rem !important;
+  font-weight: 900 !important;
+  text-align: left !important;
+  position: absolute !important;
+  left: 38% !important;
+  top: 25% !important;
+}
+
+/* Header layout body content styling - independent positioning */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .content-line {
+  color: #444444 !important;
+  text-shadow: none !important;
+  text-align: left !important;
+  position: absolute !important;
+  left: 38% !important;
+  top: 40% !important;
+  font-size: 1.3rem !important;
+}
+
+/* Header layout content body container - override center alignment */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .content-body-header {
+  text-align: left !important;
+}
+
+/* Content layouts background */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video {
+  background-image: url('/images/caution-tape-other-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Page numbers for target layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .page-number,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .page-number {
+  position: absolute;
+  bottom: 0.4rem;
+  left: 1.2rem;
+  font-size: 1rem;
+  color: #444444;
+  font-weight: bold;
+  z-index: 10;
+}
+
+/* Header context for target layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .header-context,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .header-context {
+  position: absolute;
+  left: 1.5rem;
+  top: 90%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: left center;
+  color: #FFFFFF;
+  font-weight: normal;
+  font-size: 1.1rem;
+  font-family: 'Aptos', sans-serif;
+  white-space: nowrap;
+  width: max-content;
+}
+
+
+/* Content layouts title positioning - start at 1/8th from left and higher */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .slide-header,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .slide-header {
+  margin-left: 10% !important;
+  text-align: left !important;
+  margin-top: -1.3rem !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .slide-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .slide-title {
+  text-align: left !important;
+  color: #444444 !important;
+  text-shadow: none !important;
+  font-weight: 900 !important;
+}
+
+/* Content layouts body text - dark grey color */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-content {
+  color: #444444 !important;
+}
+
+/* Content layouts section headers - dark grey color */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-title {
+  color: #444444 !important;
+}
+
+/* Content layouts list items - dark grey text with orange bullets */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video li {
+  color: #444444 !important;
+}
+
+/* Orange bullet points for all layouts including title and header */
+.slide-component.slide-component-theme-caution-tape-robotics li::marker {
+  color: #FF6B35 !important;
+}
+
+/* Remove text shadow/glow from ALL layouts and ALL text elements */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-title .lesson-length,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .slide-author,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-header .lesson-length {
+  text-shadow: none !important;
+}
+
+/* Content layouts body positioning - move content slightly to the right */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .slide-body {
+  margin-left: 2.5rem !important;
+}
+
+/* Move content lower for basic and text-image/video layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .slide-body,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .slide-body {
+  margin-top: 1rem !important;
+}
+
+/* Move video section slightly to the left in text-video layout */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .video-section {
+  margin-left: -1.5rem !important;
+}
+
+/* Two-column layout - reduce gap between columns */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .two-column-container {
+  gap: 1rem !important;
+}
+
+/* Increase base font size for all content layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .content-line {
+  font-size: 1.1rem !important;
+}
+
+/* Increase base header font size for all content layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-two-column .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-image .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-video .column-title,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-title {
+  font-size: 1.3rem !important;
+}
+
+/* Reduce font sizes specifically for grid layout */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .content-line {
+  font-size: 1rem !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-grid .grid-item-title {
+  font-size: 1.1rem !important;
+}
+
+/* Increase font sizes specifically for basic and text-image/video layouts */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-basic li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-image li,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .content-line,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video .column-content,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-text-video li {
+  font-size: 1.2rem !important;
+}
+
+/* Text styling and readability - NO SHADOWS */
+.slide-component-theme-caution-tape-robotics .slide-title,
+.slide-component-theme-caution-tape-robotics .slide-title-large,
+.slide-component-theme-caution-tape-robotics .slide-title-header {
+  color: #FFD700;
+  text-shadow: none !important;
+  font-weight: bold;
+}
+
+.slide-component-theme-caution-tape-robotics .slide-author {
+  color: #FFA500;
+  text-shadow: none !important;
+}
+
+.slide-component-theme-caution-tape-robotics .content-line {
+  color: #FFFFFF;
+  text-shadow: none !important;
+}
+
+.slide-component-theme-caution-tape-robotics .lesson-length {
+  color: #FFD700;
+  text-shadow: none !important;
+}
+
+/* Navigation and UI elements */
+.slide-component-theme-caution-tape-robotics .nav-button {
+  background-color: #FFD700;
+  color: #000000;
+  border: 2px solid #FFA500;
+  font-weight: bold;
+}
+
+.slide-component-theme-caution-tape-robotics .nav-button:disabled {
+  background-color: #666666;
+  color: #CCCCCC;
+  border: 2px solid #999999;
+}
+
+.slide-component-theme-caution-tape-robotics .indicator {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #FFFFFF;
+  border: 1px solid #FFD700;
+}
+
+.slide-component-theme-caution-tape-robotics .indicator.active {
+  background-color: #FFD700;
+  color: #000000;
+}
+
+.slide-component-theme-caution-tape-robotics .slide-navigation {
+  background-color: rgba(0, 0, 0, 0.8);
+  border-top: 2px solid #FFD700;
+}
+
+.slide-component-theme-caution-tape-robotics .grid-item {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 1px solid #FFD700;
+  color: #FFFFFF;
+}
+
+.slide-component-theme-caution-tape-robotics .present-button {
+  background-color: #FFD700;
+  color: #000000;
+  border: 2px solid #FFA500;
+  font-weight: bold;
+}
+
+.slide-component-theme-caution-tape-robotics .present-mode-overlay {
+  background-color: #000000;
+}
+
+.slide-component-theme-caution-tape-robotics .present-mode-overlay .slide-component {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Table layout specific styling */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-container {
+  border: none !important;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.95);
+  font-family: 'Aptos', sans-serif;
+  margin-left: 2rem;
+  width: 95% !important;
+  box-sizing: border-box;
+}
+
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-cell {
+  padding: 0.5rem;
+  border-right: 1px solid white !important;
+  border-bottom: 1px solid white !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  font-family: 'Aptos', sans-serif;
+}
+
+/* All header cells - base styling */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-header-cell {
+  font-weight: normal !important;
+  font-family: 'Aptos', sans-serif;
+}
+
+/* Column headers (top row) - golden background, white text */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-column-header {
+  background-color: #F6BE00 !important;
+  color: white !important;
+}
+
+/* Row headers (first column) - golden text, alternating backgrounds */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-row-header {
+  color: #F6BE00 !important;
+}
+
+/* Data cells - black text, alternating backgrounds */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-data-cell {
+  color: black !important;
+}
+
+/* Alternating row backgrounds - first row (even index = 0, 2, 4...) - cream background */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-row-even {
+  background-color: #FFF0DB !important;
+}
+
+/* Alternating row backgrounds - second row (odd index = 1, 3, 5...) - bisque background */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-row-odd {
+  background-color: #FFE4C4 !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-corner-cell {
+  background-color: #F6BE00 !important;
+  color: white !important;
+  font-family: 'Aptos', sans-serif;
+}
+
+/* Table list items font */
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-cell ul,
+.slide-component.slide-component-theme-caution-tape-robotics .layout-table .table-cell li {
+  font-family: 'Aptos', sans-serif;
+}
+
+/* Activity type labels styling - white text with parallelogram shape */
+.slide-component.slide-component-theme-caution-tape-robotics .activity-type-label {
+  color: white !important;
+  font-weight: bold !important;
+  position: absolute !important;
+  top: 0 !important;
+  right: 1rem !important;
+  padding: 0.5rem 2rem 0.5rem 1rem !important;
+  border-radius: 0 !important;
+  transform: skewX(-15deg) !important;
+  transform-origin: top right !important;
+  z-index: 20 !important;
+  margin: 0 !important;
+  border: none !important;
+  min-width: 120px !important;
+  text-align: center !important;
+  font-size: 0.9rem !important;
+}
+
+/* Unskew the text inside the parallelogram to keep it readable and centered */
+.slide-component.slide-component-theme-caution-tape-robotics .activity-type-label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.slide-component.slide-component-theme-caution-tape-robotics .activity-type-label * {
+  transform: skewX(15deg) !important;
+  display: inline-block !important;
+  font-style: normal !important;
+  text-align: center !important;
+}
+
+/* In-Class Activity - blue background (#1569C7) */
+.slide-component.slide-component-theme-caution-tape-robotics .activity-type-in-class-activity {
+  background-color: #1569C7 !important;
+}
+
+/* Homework - green background (#228B22) */
+.slide-component.slide-component-theme-caution-tape-robotics .activity-type-homework {
+  background-color: #228B22 !important;
+}

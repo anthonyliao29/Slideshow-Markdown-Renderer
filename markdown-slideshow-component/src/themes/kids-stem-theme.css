@@ -1,0 +1,163 @@
+/* Kids STEM Theme */
+.slide-component.slide-component-theme-kids-stem {
+  background-color: #FFFFFF; /* White background */
+  color: #2A3B8F; /* Bright blue text */
+  border: 3px solid #FF6B35; /* Vibrant orange border */
+  box-shadow: 0 4px 6px rgba(255, 107, 53, 0.3); /* Orange shadow effect */
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive;
+}
+
+.slide-component-theme-kids-stem .slide-title,
+.slide-component-theme-kids-stem .slide-title-large,
+.slide-component-theme-kids-stem .slide-title-header {
+  color: #FF6B35; /* Vibrant orange titles */
+  text-shadow: 2px 2px 0px #7DCE13; /* Lime green shadow */
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive;
+}
+
+.slide-component-theme-kids-stem .slide-author {
+  color: #7DCE13; /* Lime green author text */
+}
+
+.slide-component-theme-kids-stem .content-line {
+  color: #2A3B8F; /* Bright blue content text */
+}
+
+.slide-component-theme-kids-stem .lesson-length {
+  color: #FF6B35; /* Vibrant orange footer text */
+}
+
+.slide-component-theme-kids-stem .nav-button {
+  background-color: #7DCE13; /* Lime green buttons */
+  color: #FFFFFF; /* White text */
+  border: 2px solid #FF6B35; /* Orange border */
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive;
+  border-radius: 20px; /* Rounded buttons */
+}
+
+.slide-component-theme-kids-stem .nav-button:disabled {
+  background-color: #E0E0E0; /* Light gray when disabled */
+  color: #999999; /* Gray text */
+  border: 2px solid #999999; /* Gray border */
+}
+
+.slide-component-theme-kids-stem .indicator {
+  background-color: #E0E0E0; /* Light gray indicators */
+  color: #2A3B8F; /* Bright blue text */
+  border: 2px solid #FF6B35; /* Orange border */
+  border-radius: 50%; /* Circular indicators */
+}
+
+.slide-component-theme-kids-stem .indicator.active {
+  background-color: #FF6B35; /* Vibrant orange active indicator */
+  color: #FFFFFF; /* White text */
+}
+
+.slide-component-theme-kids-stem .slide-navigation {
+  background-color: #F0F8FF; /* Alice blue */
+  border-top: 3px solid #FF6B35; /* Vibrant orange border */
+}
+
+.slide-component-theme-kids-stem .grid-item {
+  background-color: #F0F8FF; /* Alice blue grid items */
+  border: 2px solid #FF6B35; /* Vibrant orange border */
+  color: #2A3B8F; /* Bright blue text */
+  border-radius: 15px; /* Rounded corners */
+}
+
+/* Theme-specific typography with matching specificity */
+.slide-component-theme-kids-stem .slide-title {
+  font-size: var(--font-size-large);
+}
+
+.slide-component-theme-kids-stem .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-kids-stem .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-kids-stem .content-line {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .lesson-length {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-kids-stem .nav-button {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .indicator {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-kids-stem .slide-counter {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-kids-stem .grid-item-title {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .grid-item-content {
+  font-size: var(--font-size-small);
+}
+
+.slide-component.slide-component-theme-kids-stem .content-body-minimal {
+  font-size: var(--font-size-base);
+  color: #2A3B8F; /* Bright blue content text */
+}
+
+.slide-component-theme-kids-stem .content-body-header {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .loading-message p,
+.slide-component-theme-kids-stem .empty-message p {
+  font-size: var(--font-size-base);
+}
+
+/* Layout-specific typography overrides */
+.slide-component-theme-kids-stem .layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-kids-stem .layout-title .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-kids-stem .layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-kids-stem .layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-kids-stem .layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-kids-stem .present-button {
+  background-color: #7DCE13;
+  color: #FFFFFF;
+  border: 2px solid #FF6B35;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive;
+  border-radius: 20px;
+}
+
+.slide-component-theme-kids-stem .present-mode-overlay {
+  background-color: #F0F8FF;
+}
+
+.slide-component-theme-kids-stem .present-mode-overlay .slide-component {
+  border: 3px solid #FF6B35;
+  box-shadow: 0 4px 6px rgba(255, 107, 53, 0.3);
+}

@@ -1,0 +1,164 @@
+/* Default Theme */
+.slide-component.slide-component-theme-default {
+  background-color: #FFFFFF; /* White background */
+  color: #333333; /* Dark gray text */
+  border: 1px solid #e0e0e0; /* Light gray border */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Standard shadow */
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+/* Table layout styling for default theme */
+.slide-component.slide-component-theme-default .layout-table .table-container {
+  border: 1px solid #e0e0e0;
+}
+
+.slide-component.slide-component-theme-default .layout-table .table-header-cell {
+  background-color: #f8f9fa;
+  color: #007acc;
+}
+
+.slide-component-theme-default .slide-title,
+.slide-component-theme-default .slide-title-large,
+.slide-component-theme-default .slide-title-header {
+  color: #007acc; /* Professional blue titles */
+}
+
+.slide-component-theme-default .slide-author {
+  color: #666666; /* Gray author text */
+}
+
+.slide-component-theme-default .content-line {
+  color: #333333; /* Dark gray content text */
+}
+
+.slide-component-theme-default .lesson-length {
+  color: #666666; /* Gray footer text */
+}
+
+.slide-component-theme-default .nav-button {
+  background-color: #007acc; /* Professional blue buttons */
+  color: #FFFFFF; /* White text */
+  border: none;
+}
+
+.slide-component-theme-default .nav-button:disabled {
+  background-color: #e0e0e0; /* Light gray when disabled */
+  color: #999999; /* Gray text */
+}
+
+.slide-component-theme-default .indicator {
+  background-color: #e0e0e0; /* Light gray indicators */
+  color: #333333; /* Dark gray text */
+  border: none;
+}
+
+.slide-component-theme-default .indicator.active {
+  background-color: #007acc; /* Professional blue active indicator */
+  color: #FFFFFF; /* White text */
+}
+
+.slide-component-theme-default .slide-navigation {
+  background-color: #FFFFFF; /* White */
+  border-top: 1px solid #e0e0e0; /* Light gray border */
+}
+
+.slide-component-theme-default .grid-item {
+  background-color: #f9f9f9; /* Very light gray grid items */
+  border: 1px solid #e0e0e0; /* Light gray border */
+  color: #333333; /* Dark gray text */
+}
+
+/* Theme-specific typography with matching specificity */
+.slide-component-theme-default .slide-title {
+  font-size: var(--font-size-large);
+}
+
+.slide-component-theme-default .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-default .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-default .content-line {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .lesson-length {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-default .nav-button {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .indicator {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-default .slide-counter {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-default .grid-item-title {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .grid-item-content {
+  font-size: var(--font-size-small);
+}
+
+.slide-component.slide-component-theme-default .content-body-minimal {
+  font-size: var(--font-size-base);
+  color: #333333; /* Dark gray content text */
+}
+
+.slide-component-theme-default .content-body-header {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .loading-message p,
+.slide-component-theme-default .empty-message p {
+  font-size: var(--font-size-base);
+}
+
+/* Layout-specific typography overrides */
+.slide-component-theme-default .layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-default .layout-title .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-default .layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-default .layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-default .layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-default .present-button {
+  background-color: #007acc;
+  color: #FFFFFF;
+  border: none;
+}
+
+.slide-component-theme-default .present-mode-overlay {
+  background-color: #FFFFFF;
+}
+
+.slide-component-theme-default .present-mode-overlay .slide-component {
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

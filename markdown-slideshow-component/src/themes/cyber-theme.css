@@ -1,0 +1,159 @@
+/* Cyber Theme */
+.slide-component.slide-component-theme-cyber {
+  background-color: #0A0A0A; /* Dark gray background */
+  color: #00FF00; /* Lime green text */
+  border: 2px solid #00FFFF; /* Cyan border */
+  box-shadow: 0 4px 6px rgba(0, 255, 255, 0.5); /* Cyan shadow effect */
+  font-family: 'Courier New', 'Monaco', monospace;
+}
+
+.slide-component.slide-component-theme-cyber .slide-title,
+.slide-component.slide-component-theme-cyber .slide-title-large,
+.slide-component.slide-component-theme-cyber .slide-title-header {
+  color: #00FFFF; /* Cyan titles */
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8); /* Glowing effect */
+  font-family: 'Courier New', 'Monaco', monospace;
+}
+
+.slide-component-theme-cyber .slide-author {
+  color: #FF00FF; /* Magenta author text */
+}
+
+.slide-component-theme-cyber .content-line {
+  color: #00FF00; /* Lime green content text */
+}
+
+.slide-component-theme-cyber .lesson-length {
+  color: #00FFFF; /* Cyan footer text */
+}
+
+.slide-component-theme-cyber .nav-button {
+  background-color: #000000; /* Black buttons */
+  color: #00FFFF; /* Cyan text */
+  border: 1px solid #00FFFF; /* Cyan border */
+  font-family: 'Courier New', 'Monaco', monospace;
+}
+
+.slide-component-theme-cyber .nav-button:disabled {
+  background-color: #111111; /* Dark gray when disabled */
+  color: #006666; /* Dark cyan text */
+  border: 1px solid #006666; /* Dark cyan border */
+}
+
+.slide-component-theme-cyber .indicator {
+  background-color: #111111; /* Dark gray indicators */
+  color: #00FFFF; /* Cyan text */
+  border: 1px solid #00FFFF; /* Cyan border */
+}
+
+.slide-component-theme-cyber .indicator.active {
+  background-color: #00FFFF; /* Cyan active indicator */
+  color: #000000; /* Black text */
+}
+
+.slide-component-theme-cyber .slide-navigation {
+  background-color: #000000; /* Black */
+  border-top: 1px solid #00FFFF; /* Cyan border */
+}
+
+.slide-component-theme-cyber .grid-item {
+  background-color: #111111; /* Dark gray grid items */
+  border: 1px solid #00FFFF; /* Cyan border */
+  color: #00FF00; /* Lime green text */
+}
+
+/* Theme-specific typography with matching specificity */
+.slide-component-theme-cyber .slide-title {
+  font-size: var(--font-size-large);
+}
+
+.slide-component-theme-cyber .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-cyber .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-cyber .content-line {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .lesson-length {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-cyber .nav-button {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .indicator {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-cyber .slide-counter {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-cyber .grid-item-title {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .grid-item-content {
+  font-size: var(--font-size-small);
+}
+
+.slide-component.slide-component-theme-cyber .content-body-minimal {
+  font-size: var(--font-size-base);
+  color: #00FF00; /* Lime green content text */
+}
+
+.slide-component-theme-cyber .content-body-header {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .present-button {
+  background-color: #000000;
+  color: #00FFFF;
+  border: 1px solid #00FFFF;
+  font-family: 'Courier New', 'Monaco', monospace;
+}
+
+.slide-component-theme-cyber .loading-message p,
+.slide-component-theme-cyber .empty-message p {
+  font-size: var(--font-size-base);
+}
+
+/* Layout-specific typography overrides */
+.slide-component-theme-cyber .layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-cyber .layout-title .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-cyber .layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-cyber .layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-cyber .layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-cyber .present-mode-overlay {
+  background-color: #0A0A0A;
+}
+
+.slide-component-theme-cyber .present-mode-overlay .slide-component {
+  border: 2px solid #00FFFF;
+  box-shadow: 0 4px 6px rgba(0, 255, 255, 0.5);
+}

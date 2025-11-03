@@ -1,0 +1,160 @@
+/* Ocean Theme */
+.slide-component.slide-component-theme-ocean {
+  background-color: #E0F7FA; /* Light cyan background */
+  color: #00695C; /* Dark green text */
+  border: 1px solid #80DEEA; /* Light blue border */
+  box-shadow: 0 4px 6px rgba(0, 150, 180, 0.2); /* Teal shadow effect */
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.slide-component-theme-ocean .slide-title,
+.slide-component-theme-ocean .slide-title-large,
+.slide-component-theme-ocean .slide-title-header {
+  color: #006064; /* Dark teal titles */
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.slide-component-theme-ocean .slide-author {
+  color: #00838F; /* Teal author text */
+}
+
+.slide-component-theme-ocean .content-line {
+  color: #00695C; /* Dark green content text */
+}
+
+.slide-component-theme-ocean .lesson-length {
+  color: #00838F; /* Teal footer text */
+}
+
+.slide-component-theme-ocean .nav-button {
+  background-color: #006064; /* Dark teal buttons */
+  color: #FFFFFF; /* White text */
+  border: none;
+  border-radius: 8px; /* Slightly rounded buttons */
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.slide-component-theme-ocean .nav-button:disabled {
+  background-color: #B2EBF2; /* Light cyan when disabled */
+  color: #999999; /* Gray text */
+}
+
+.slide-component-theme-ocean .indicator {
+  background-color: #B2EBF2; /* Light cyan indicators */
+  color: #006064; /* Dark teal text */
+  border: 1px solid #0097A7; /* Light teal border */
+  border-radius: 4px; /* Slightly rounded indicators */
+}
+
+.slide-component-theme-ocean .indicator.active {
+  background-color: #0097A7; /* Light teal active indicator */
+  color: #FFFFFF; /* White text */
+}
+
+.slide-component-theme-ocean .slide-navigation {
+  background-color: #E0F7FA; /* Light cyan */
+  border-top: 1px solid #80DEEA; /* Light blue border */
+}
+
+.slide-component-theme-ocean .grid-item {
+  background-color: #F0F0F0; /* Light gray grid items */
+  border: 1px solid #80DEEA; /* Light blue border */
+  color: #00695C; /* Dark green text */
+}
+
+/* Theme-specific typography with matching specificity */
+.slide-component-theme-ocean .slide-title {
+  font-size: var(--font-size-large);
+}
+
+.slide-component-theme-ocean .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-ocean .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-ocean .content-line {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .lesson-length {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-ocean .nav-button {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .indicator {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-ocean .slide-counter {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-ocean .grid-item-title {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .grid-item-content {
+  font-size: var(--font-size-small);
+}
+
+.slide-component.slide-component-theme-ocean .content-body-minimal {
+  font-size: var(--font-size-base);
+  color: #00695C; /* Dark green content text */
+}
+
+.slide-component-theme-ocean .content-body-header {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .loading-message p,
+.slide-component-theme-ocean .empty-message p {
+  font-size: var(--font-size-base);
+}
+
+/* Layout-specific typography overrides */
+.slide-component-theme-ocean .layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-ocean .layout-title .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-ocean .layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-ocean .layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-ocean .layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-ocean .present-button {
+  background-color: #006064;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.slide-component-theme-ocean .present-mode-overlay {
+  background-color: #E0F7FA;
+}
+
+.slide-component-theme-ocean .present-mode-overlay .slide-component {
+  border: 1px solid #80DEEA;
+  box-shadow: 0 4px 6px rgba(0, 150, 180, 0.2);
+}

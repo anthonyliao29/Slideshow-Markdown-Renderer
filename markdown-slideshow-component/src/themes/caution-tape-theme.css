@@ -1,0 +1,156 @@
+/* Caution Tape Theme */
+.slide-component.slide-component-theme-caution-tape {
+  background-color: #000000; /* Black background */
+  color: #FFFFFF; /* White text */
+  border: 3px solid #FFD700; /* Bright yellow border */
+  box-shadow: 0 4px 6px rgba(255, 215, 0, 0.7); /* Yellow shadow effect */
+}
+
+.slide-component-theme-caution-tape .slide-title,
+.slide-component-theme-caution-tape .slide-title-large,
+.slide-component-theme-caution-tape .slide-title-header {
+  color: #FFD700; /* Bright yellow titles */
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8); /* Glowing effect */
+  font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+}
+
+.slide-component-theme-caution-tape .slide-author {
+  color: #FF4500; /* Orange Red author text */
+}
+
+.slide-component-theme-caution-tape .content-line {
+  color: #FFFFFF; /* White content text */
+}
+
+.slide-component-theme-caution-tape .lesson-length {
+  color: #FFD700; /* Bright yellow footer text */
+}
+
+.slide-component-theme-caution-tape .nav-button {
+  background-color: #FFD700; /* Bright yellow buttons */
+  color: #000000; /* Black text */
+  border: 2px solid #FFFFFF; /* White border */
+}
+
+.slide-component-theme-caution-tape .nav-button:disabled {
+  background-color: #333333; /* Dark gray when disabled */
+  color: #666666; /* Gray text */
+}
+
+.slide-component-theme-caution-tape .indicator {
+  background-color: #333333; /* Dark gray indicators */
+  color: #FFFFFF; /* White text */
+  border: 1px solid #FFD700; /* Yellow border */
+}
+
+.slide-component-theme-caution-tape .indicator.active {
+  background-color: #FFD700; /* Bright yellow active indicator */
+  color: #000000; /* Black text */
+}
+
+.slide-component-theme-caution-tape .slide-navigation {
+  background-color: #111111; /* Very dark gray */
+  border-top: 2px solid #FFD700; /* Yellow border */
+}
+
+.slide-component-theme-caution-tape .grid-item {
+  background-color: #222222; /* Dark gray grid items */
+  border: 1px solid #FFD700; /* Yellow border */
+  color: #FFFFFF; /* White text */
+}
+
+/* Theme-specific typography with matching specificity */
+.slide-component-theme-caution-tape .slide-title {
+  font-size: var(--font-size-large);
+}
+
+.slide-component-theme-caution-tape .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-caution-tape .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-caution-tape .content-line {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .lesson-length {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-caution-tape .nav-button {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .indicator {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-caution-tape .slide-counter {
+  font-size: var(--font-size-small);
+}
+
+.slide-component-theme-caution-tape .grid-item-title {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .grid-item-content {
+  font-size: var(--font-size-small);
+}
+
+.slide-component.slide-component-theme-caution-tape .content-body-minimal {
+  font-size: var(--font-size-base);
+  color: #FFFFFF; /* White content text */
+}
+
+.slide-component-theme-caution-tape .content-body-header {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .loading-message p,
+.slide-component-theme-caution-tape .empty-message p {
+  font-size: var(--font-size-base);
+}
+
+/* Layout-specific typography overrides */
+.slide-component-theme-caution-tape .layout-title .slide-title-large {
+  font-size: var(--font-size-xxxl);
+}
+
+.slide-component-theme-caution-tape .layout-title .slide-author {
+  font-size: var(--font-size-base);
+}
+
+.slide-component-theme-caution-tape .layout-title .content-body-minimal {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-caution-tape .layout-header .slide-title-header {
+  font-size: var(--font-size-xxl);
+}
+
+.slide-component-theme-caution-tape .layout-header .content-body-header {
+  font-size: var(--font-size-medium);
+}
+
+.slide-component-theme-caution-tape .present-button {
+  background-color: #FFD700;
+  color: #000000;
+  border: 2px solid #FFFFFF;
+  font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+}
+
+.slide-component-theme-caution-tape .present-mode-overlay {
+  background-color: #000000;
+}
+
+.slide-component-theme-caution-tape .present-mode-overlay .slide-component {
+  border: 3px solid #FFD700;
+  box-shadow: 0 4px 6px rgba(255, 215, 0, 0.7);
+}
